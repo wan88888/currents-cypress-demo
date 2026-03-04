@@ -1,0 +1,9 @@
+{
+  "name": "currents-cypress-demo",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "cypress": "^12.0.0",
+    "cypress-cloud": "^1.13.1"
+  }
+}
